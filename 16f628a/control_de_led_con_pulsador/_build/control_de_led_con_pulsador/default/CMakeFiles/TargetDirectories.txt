@@ -1,0 +1,4 @@
+/media/krilin/Trabajo/programacion/mplab/pic16f628a/control_de_led_con_pulsador/_build/control_de_led_con_pulsador/default/CMakeFiles/control_de_led_con_pulsador_default_default_XC8_compile.dir
+/media/krilin/Trabajo/programacion/mplab/pic16f628a/control_de_led_con_pulsador/_build/control_de_led_con_pulsador/default/CMakeFiles/control_de_led_con_pulsador_default_image_non_Kp_6.dir
+/media/krilin/Trabajo/programacion/mplab/pic16f628a/control_de_led_con_pulsador/_build/control_de_led_con_pulsador/default/CMakeFiles/edit_cache.dir
+/media/krilin/Trabajo/programacion/mplab/pic16f628a/control_de_led_con_pulsador/_build/control_de_led_con_pulsador/default/CMakeFiles/rebuild_cache.dir

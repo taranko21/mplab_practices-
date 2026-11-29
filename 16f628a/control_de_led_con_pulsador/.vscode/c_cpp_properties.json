@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/opt/microchip/xc8/v3.10/pic/include"
+            ],
+            "defines": [],
+            "compilerPath": "/opt/microchip/xc8/v3.10/pic/include/xc.h",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-clang-x64",
+            "configurationProvider": "microchip.mplab-clangd"
+        }
+    ],
+    "version": 4
+}

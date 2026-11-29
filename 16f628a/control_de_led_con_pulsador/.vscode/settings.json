@@ -1,0 +1,9 @@
+{
+    "mplab.clangd.arguments": [
+        "--header-insertion=never"
+    ],
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/control_de_led_con_pulsador/default",
+    "mplab.clangd.path": "",
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "cmake.sourceDirectory": "/media/krilinx/Trabajo/programacion/mplab/pic16f628a/control_de_led_con_pulsador/cmake/control_de_led_con_pulsador/default"
+}

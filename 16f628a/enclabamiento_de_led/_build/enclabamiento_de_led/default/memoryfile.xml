@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="/media/krilinx/Trabajo/programacion/mplab/pic16f628a/enclabamiento_de_led/out/enclabamiento_de_led/default.hex">
+    <memory name="program">
+      <units>words</units>
+      <length>2048</length>
+      <used>58</used>
+      <free>1990</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>224</length>
+      <used>6</used>
+      <free>218</free>
+    </memory>
+  </executable>
+</project>

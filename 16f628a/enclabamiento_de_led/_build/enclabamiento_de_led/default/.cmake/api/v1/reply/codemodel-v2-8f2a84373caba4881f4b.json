@@ -1,0 +1,69 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "enclabamiento_de_led_default_project",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "enclabamiento_de_led_default_default_XC8_compile::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-enclabamiento_de_led_default_default_XC8_compile-6bc7ae31973a98b3b477.json",
+					"name" : "enclabamiento_de_led_default_default_XC8_compile",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "enclabamiento_de_led_default_image_8fCv5GPh::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-enclabamiento_de_led_default_image_8fCv5GPh-6cec542ce14dc7edbed6.json",
+					"name" : "enclabamiento_de_led_default_image_8fCv5GPh",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/media/krilinx/Trabajo/programacion/mplab/pic16f628a/enclabamiento_de_led/_build/enclabamiento_de_led/default",
+		"source" : "/media/krilinx/Trabajo/programacion/mplab/pic16f628a/enclabamiento_de_led/cmake/enclabamiento_de_led/default"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

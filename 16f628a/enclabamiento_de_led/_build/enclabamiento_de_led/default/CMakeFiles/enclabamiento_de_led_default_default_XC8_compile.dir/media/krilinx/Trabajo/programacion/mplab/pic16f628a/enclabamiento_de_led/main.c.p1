@@ -1,0 +1,182 @@
+Version 4.0 HI-TECH Software Intermediate Code
+[p mainexit ]
+"751 /home/krilinx/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8/pic/include/proc/pic16f628a.h
+[v _CMCON `Vuc ~T0 @X0 0 e@31 ]
+"1605
+[v _TRISA3 `Vb ~T0 @X0 0 e@1067 ]
+"1599
+[v _TRISA1 `Vb ~T0 @X0 0 e@1065 ]
+"1449
+[v _RA1 `Vb ~T0 @X0 0 e@41 ]
+"1455
+[v _RA3 `Vb ~T0 @X0 0 e@43 ]
+[v F164 `(v ~T0 @X0 1 tf1`ul ]
+"20 /opt/microchip/xc8/v4.00/pic/include/builtins.h
+[v __delay `JF164 ~T0 @X0 0 e ]
+[p i __delay ]
+"12 /media/krilinx/Trabajo/programacion/mplab/pic16f628a/enclabamiento_de_led/main.c
+[p x FOSC  =  XT         ]
+"13
+[p x WDTE  =  OFF        ]
+"14
+[p x PWRTE  =  OFF       ]
+"15
+[p x MCLRE  =  OFF       ]
+"16
+[p x BOREN  =  OFF       ]
+"17
+[p x LVP  =  OFF         ]
+"18
+[p x CPD  =  OFF         ]
+"19
+[p x CP  =  OFF          ]
+"38 /home/krilinx/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8/pic/include/proc/pic16f628a.h
+[; <" INDF equ 00h ;# ">
+"45
+[; <" TMR0 equ 01h ;# ">
+"52
+[; <" PCL equ 02h ;# ">
+"59
+[; <" STATUS equ 03h ;# ">
+"145
+[; <" FSR equ 04h ;# ">
+"152
+[; <" PORTA equ 05h ;# ">
+"214
+[; <" PORTB equ 06h ;# ">
+"276
+[; <" PCLATH equ 0Ah ;# ">
+"296
+[; <" INTCON equ 0Bh ;# ">
+"374
+[; <" PIR1 equ 0Ch ;# ">
+"431
+[; <" TMR1 equ 0Eh ;# ">
+"438
+[; <" TMR1L equ 0Eh ;# ">
+"445
+[; <" TMR1H equ 0Fh ;# ">
+"452
+[; <" T1CON equ 010h ;# ">
+"511
+[; <" TMR2 equ 011h ;# ">
+"518
+[; <" T2CON equ 012h ;# ">
+"589
+[; <" CCPR1 equ 015h ;# ">
+"596
+[; <" CCPR1L equ 015h ;# ">
+"603
+[; <" CCPR1H equ 016h ;# ">
+"610
+[; <" CCP1CON equ 017h ;# ">
+"668
+[; <" RCSTA equ 018h ;# ">
+"739
+[; <" TXREG equ 019h ;# ">
+"746
+[; <" RCREG equ 01Ah ;# ">
+"753
+[; <" CMCON equ 01Fh ;# ">
+"823
+[; <" OPTION_REG equ 081h ;# ">
+"893
+[; <" TRISA equ 085h ;# ">
+"955
+[; <" TRISB equ 086h ;# ">
+"1017
+[; <" PIE1 equ 08Ch ;# ">
+"1074
+[; <" PCON equ 08Eh ;# ">
+"1123
+[; <" PR2 equ 092h ;# ">
+"1130
+[; <" TXSTA equ 098h ;# ">
+"1187
+[; <" SPBRG equ 099h ;# ">
+"1194
+[; <" EEDATA equ 09Ah ;# ">
+"1201
+[; <" EEADR equ 09Bh ;# ">
+"1208
+[; <" EECON1 equ 09Ch ;# ">
+"1246
+[; <" EECON2 equ 09Dh ;# ">
+"1253
+[; <" VRCON equ 09Fh ;# ">
+[v $root$_main `(v ~T0 @X0 0 e ]
+"25 /media/krilinx/Trabajo/programacion/mplab/pic16f628a/enclabamiento_de_led/main.c
+[v _main `(i ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"27
+[e = _CMCON -> -> 7 `i `uc ]
+"28
+[e = _TRISA3 -> -> 1 `i `b ]
+"29
+[e = _TRISA1 -> -> 0 `i `b ]
+"30
+[v _contador `i ~T0 @X0 1 a ]
+[e = _contador -> 0 `i ]
+"31
+[e = _RA1 -> -> 0 `i `b ]
+"32
+[e :U 57 ]
+{
+"33
+[e $ ! == -> _RA3 `i -> 1 `i 59  ]
+{
+"34
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"35
+[e ++ _contador -> 1 `i ]
+"36
+[e $ ! == _contador -> 2 `i 60  ]
+{
+"37
+[e = _contador -> 0 `i ]
+"38
+}
+[e :U 60 ]
+"39
+[e $U 61  ]
+[e :U 62 ]
+{
+"41
+}
+[e :U 61 ]
+"39
+[e $ == -> _RA3 `i -> 1 `i 62  ]
+[e :U 63 ]
+"42
+}
+[e :U 59 ]
+"43
+[e $ ! == _contador -> 1 `i 64  ]
+{
+"44
+[e = _RA1 -> -> 1 `i `b ]
+"45
+}
+[e $U 65  ]
+"46
+[e :U 64 ]
+{
+"47
+[e = _RA1 -> -> 0 `i `b ]
+"48
+}
+[e :U 65 ]
+"49
+}
+[e :U 56 ]
+"32
+[e $U 57  ]
+[e :U 58 ]
+"50
+[e ) -> 0 `i ]
+[e $UE 55  ]
+"51
+[e :UE 55 ]
+}

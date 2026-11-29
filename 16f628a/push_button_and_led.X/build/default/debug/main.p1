@@ -1,0 +1,199 @@
+Version 4.0 HI-TECH Software Intermediate Code
+[p mainexit ]
+"765 /opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 765: extern volatile unsigned char CMCON __attribute__((address(0x01F)));
+[v _CMCON `Vuc ~T0 @X0 0 e@31 ]
+"911
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 911:     struct {
+[s S39 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S39 . TRISA0 TRISA1 TRISA2 TRISA3 TRISA4 TRISA5 TRISA6 TRISA7 ]
+"910
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 910: typedef union {
+[u S38 `S39 1 ]
+[n S38 . . ]
+"922
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 922: extern volatile TRISAbits_t TRISAbits __attribute__((address(0x085)));
+[v _TRISAbits `VS38 ~T0 @X0 0 e@133 ]
+"1463
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1463: extern volatile __bit RA1 __attribute__((address(0x29)));
+[v _RA1 `Vb ~T0 @X0 0 e@41 ]
+"1466
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1466: extern volatile __bit RA2 __attribute__((address(0x2A)));
+[v _RA2 `Vb ~T0 @X0 0 e@42 ]
+"14 main.c
+[p x FOSC  =  XT         ]
+"15
+[p x WDTE  =  OFF        ]
+"16
+[p x PWRTE  =  OFF       ]
+"17
+[p x MCLRE  =  OFF       ]
+"18
+[p x BOREN  =  OFF       ]
+"19
+[p x LVP  =  OFF         ]
+"20
+[p x CPD  =  OFF         ]
+"21
+[p x CP  =  OFF          ]
+"52 /opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 52: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"59
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 59: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"66
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 66: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"73
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 73: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"159
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 159: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"166
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 166: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"228
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 228: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"290
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 290: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"310
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 310: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"388
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 388: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"445
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 445: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"452
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 452: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"459
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 459: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"466
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 466: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"525
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 525: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"532
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 532: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"603
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 603: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"610
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 610: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"617
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 617: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"624
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 624: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"682
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 682: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"753
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 753: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"760
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 760: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"767
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 767: __asm("CMCON equ 01Fh");
+[; <" CMCON equ 01Fh ;# ">
+"837
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 837: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"907
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 907: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"969
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 969: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1031
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1031: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1088
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1088: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1137
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1137: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1144
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1144: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"1201
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1201: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"1208
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1208: __asm("EEDATA equ 09Ah");
+[; <" EEDATA equ 09Ah ;# ">
+"1215
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1215: __asm("EEADR equ 09Bh");
+[; <" EEADR equ 09Bh ;# ">
+"1222
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1222: __asm("EECON1 equ 09Ch");
+[; <" EECON1 equ 09Ch ;# ">
+"1260
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1260: __asm("EECON2 equ 09Dh");
+[; <" EECON2 equ 09Dh ;# ">
+"1267
+[; ;/opt/microchip/mplabx/v6.30/packs/Microchip/PIC16Fxxx_DFP/1.7.162/xc8/pic/include/proc/pic16f628a.h: 1267: __asm("VRCON equ 09Fh");
+[; <" VRCON equ 09Fh ;# ">
+[v $root$_main `(v ~T0 @X0 0 e ]
+"30 main.c
+[; ;main.c: 30: void main(void) {
+[v _main `(v ~T0 @X0 1 ef ]
+{
+[e :U _main ]
+[f ]
+"32
+[; ;main.c: 32:     CMCON = 0b00000111;
+[e = _CMCON -> -> 7 `i `uc ]
+"33
+[; ;main.c: 33:     TRISAbits.TRISA1 = 1;
+[e = . . _TRISAbits 0 1 -> -> 1 `i `uc ]
+"34
+[; ;main.c: 34:     TRISAbits.TRISA2 = 0;
+[e = . . _TRISAbits 0 2 -> -> 0 `i `uc ]
+"35
+[; ;main.c: 35:     while(1){
+[e :U 57 ]
+{
+"36
+[; ;main.c: 36:         if(RA1 == 1){
+[e $ ! == -> _RA1 `i -> 1 `i 59  ]
+{
+"37
+[; ;main.c: 37:             RA2 = 1;
+[e = _RA2 -> -> 1 `i `b ]
+"38
+[; ;main.c: 38:         }else{
+}
+[e $U 60  ]
+[e :U 59 ]
+{
+"39
+[; ;main.c: 39:             RA2 = 0;
+[e = _RA2 -> -> 0 `i `b ]
+"40
+[; ;main.c: 40:         }
+}
+[e :U 60 ]
+"41
+[; ;main.c: 41:     }
+}
+[e :U 56 ]
+[e $U 57  ]
+[e :U 58 ]
+"42
+[; ;main.c: 42: }
+[e :UE 55 ]
+}
